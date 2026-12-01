@@ -11,18 +11,6 @@
       "street": "Rua Aurora Soares Barbosa",
       "subtype": "ROAD_CLOSED_EVENT",
       "type": "ROAD_CLOSED"
-    },
-    {
-      "id": "1796147449703",
-      "type": "ROAD_CLOSED",
-      "subtype": "ROAD_CLOSED_CONSTRUCTION",
-      "description": "obra",
-      "street": "Rua Machado de Assis",
-      "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.540100 -46.777811 -23.540601 -46.777596",
-      "creationtime": "2026-12-01T14:50:49-03:00",
-      "starttime": "2026-12-01T14:58:00-03:00",
-      "endtime": "2026-12-01T18:00:00-03:00"
     }
   ]
 }
