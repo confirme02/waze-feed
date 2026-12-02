@@ -13,16 +13,16 @@
       "type": "ROAD_CLOSED"
     },
     {
-      "id": "1796148322539",
-      "type": "ROAD_CLOSED",
-      "subtype": "ROAD_CLOSED_CONSTRUCTION",
-      "description": "obra na via.",
-      "street": "Rua Machado de Assis",
+      "id": "1796232421198",
+      "type": "HAZARD",
+      "subtype": "HAZARD_ON_ROAD",
+      "description": "Cabos energizados na via.",
+      "street": "Avenida Doutor Alberto Jackson Byington",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.540683 -46.777564 -23.540811 -46.777494",
-      "creationtime": "2026-12-01T15:05:22-03:00",
-      "starttime": "2026-12-01T15:07:00-03:00",
-      "endtime": "2026-12-01T18:00:00-03:00"
+      "polyline": "-23.498032 -46.769575 -23.498160 -46.769591 -23.498254 -46.769623 -23.498332 -46.769634 -23.498421 -46.769656 -23.498446 -46.769656",
+      "creationtime": "2026-12-02T14:27:01-03:00",
+      "starttime": "2026-12-02T14:25:00-03:00",
+      "endtime": "2026-12-02T16:00:00-03:00"
     }
   ]
 }
