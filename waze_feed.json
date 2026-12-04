@@ -17,10 +17,10 @@
       "type": "ROAD_CLOSED",
       "subtype": "ROAD_CLOSED_EVENT",
       "description": "EVENTO",
-      "street": "Avenida dos Autonomistas",
+      "street": "Avenida Lázaro de Mello Brandão",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.539699 -46.772849 -23.539950 -46.772833 -23.540142 -46.772801 -23.540353 -46.772806",
-      "creationtime": "2026-12-04T18:07:28-03:00",
+      "polyline": "-23.539729 -46.772828 -23.539876 -46.772795 -23.540009 -46.772817 -23.540127 -46.772811 -23.540299 -46.772795",
+      "creationtime": "2026-12-04T18:07:48-03:00",
       "starttime": "2026-12-04T18:00:00-03:00",
       "endtime": "2026-12-04T23:59:00-03:00"
     }
