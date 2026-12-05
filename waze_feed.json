@@ -1,28 +1,16 @@
 {
   "incidents": [
     {
-      "id": "1796418419778",
+      "id": "1796464235845",
       "type": "ROAD_CLOSED",
       "subtype": "ROAD_CLOSED_EVENT",
-      "description": "EVENTO",
+      "description": "evento de natal",
       "street": "Rua Aurora Soares Barbosa",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.539989 -46.772479 -23.539940 -46.772586 -23.539950 -46.772693 -23.539980 -46.772736",
-      "creationtime": "2026-12-04T18:06:59-03:00",
-      "starttime": "2026-12-04T18:00:00-03:00",
-      "endtime": "2026-12-04T23:59:00-03:00"
-    },
-    {
-      "id": "1796418448657",
-      "type": "ROAD_CLOSED",
-      "subtype": "ROAD_CLOSED_EVENT",
-      "description": "EVENTO",
-      "street": "Avenida Lázaro de Mello Brandão",
-      "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.539729 -46.772828 -23.539876 -46.772795 -23.540009 -46.772817 -23.540127 -46.772811 -23.540299 -46.772795",
-      "creationtime": "2026-12-04T18:07:48-03:00",
-      "starttime": "2026-12-04T18:00:00-03:00",
-      "endtime": "2026-12-04T23:59:00-03:00"
+      "polyline": "-23.539944 -46.772527 -23.539934 -46.772543",
+      "creationtime": "2026-12-05T06:50:35-03:00",
+      "starttime": "2026-12-05T06:48:00-03:00",
+      "endtime": "2026-12-07T06:49:00-03:00"
     }
   ]
 }
