@@ -1,16 +1,15 @@
 {
   "incidents": [
     {
-      "id": "1796736629988",
+      "id": "1796943519199",
       "type": "ROAD_CLOSED",
-      "subtype": "ROAD_CLOSED_EVENT",
-      "description": "INTERDITADO",
-      "street": "Rua Aurora Soares Barbosa",
+      "description": "Via interditada",
+      "street": "Avenida Jaguaribe",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.539945 -46.772538 -23.539906 -46.772624 -23.539950 -46.772678",
-      "creationtime": "2026-12-08T10:30:29-03:00",
-      "starttime": "2026-12-08T10:30:00-03:00",
-      "endtime": "2026-12-08T23:59:00-03:00"
+      "polyline": "-23.556272 -46.787987",
+      "creationtime": "2026-12-10T19:58:39-03:00",
+      "starttime": "2026-12-10T20:05:00-03:00",
+      "endtime": "2026-12-10T23:59:00-03:00"
     }
   ]
 }
