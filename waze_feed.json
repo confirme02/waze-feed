@@ -1,16 +1,16 @@
 {
   "incidents": [
     {
-      "id": "1797289587809",
+      "id": "1797666335799",
       "type": "ROAD_CLOSED",
       "subtype": "ROAD_CLOSED_HAZARD",
-      "description": "OBRAS NA VIA",
-      "street": "Rua José Alves",
+      "description": "Semáforo Inoperante",
+      "street": "Avenida dos Autonomistas",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.543511 -46.807905 -23.542547 -46.806890",
-      "creationtime": "2026-12-14T20:06:27-03:00",
-      "starttime": "2026-12-14T20:10:00-03:00",
-      "endtime": "2026-12-14T23:58:00-03:00"
+      "polyline": "-23.540383 -46.769050",
+      "creationtime": "2026-12-19T04:45:35-03:00",
+      "starttime": "2026-12-19T04:50:00-03:00",
+      "endtime": "2026-12-19T10:00:00-03:00"
     }
   ]
 }
