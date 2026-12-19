@@ -1,16 +1,3 @@
 {
-  "incidents": [
-    {
-      "creationtime": "2026-12-19T05:21:31-03:00",
-      "description": "Semáforo Inoperante",
-      "direction": "BOTH_DIRECTIONS",
-      "endtime": "2026-12-19T10:00:00-03:00",
-      "id": "1797666335799",
-      "polyline": "-23.540383 -46.769050 -23.540496 -46.768959 -23.540619 -46.768862 -23.540693 -46.768776 -23.540727 -46.768626 -23.540663 -46.768540",
-      "starttime": "2026-12-19T04:50:00-03:00",
-      "street": "Avenida dos Autonomistas",
-      "subtype": "ROAD_CLOSED_HAZARD",
-      "type": "ROAD_CLOSED"
-    }
-  ]
+  "incidents": []
 }
