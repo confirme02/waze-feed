@@ -1,3 +1,15 @@
 {
-  "incidents": []
+  "incidents": [
+    {
+      "id": "1797814769496",
+      "type": "ROAD_CLOSED",
+      "description": "Via Interditada",
+      "street": "Rua Dimitri Sensaud de Lavaud",
+      "direction": "BOTH_DIRECTIONS",
+      "polyline": "-23.542527 -46.773776",
+      "creationtime": "2026-12-20T21:59:29-03:00",
+      "starttime": "2026-12-20T22:05:00-03:00",
+      "endtime": "2026-12-20T23:59:00-03:00"
+    }
+  ]
 }
