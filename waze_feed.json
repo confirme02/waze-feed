@@ -1,15 +1,15 @@
 {
   "incidents": [
     {
-      "id": "1797814769496",
-      "type": "ROAD_CLOSED",
-      "description": "Via Interditada",
-      "street": "Rua Dimitri Sensaud de Lavaud",
+      "id": "1797989455273",
+      "type": "CONSTRUCTION",
+      "description": "OBRAS NA VIA",
+      "street": "Avenida dos Autonomistas",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.542527 -46.773776 -23.542503 -46.773867 -23.542542 -46.773674 -23.542547 -46.773604 -23.542606 -46.773835 -23.542547 -46.773535 -23.542552 -46.773417 -23.542571 -46.773197 -23.542562 -46.772901 -23.542571 -46.772810 -23.542576 -46.772767",
-      "creationtime": "2026-12-20T22:00:14-03:00",
-      "starttime": "2026-12-20T22:05:00-03:00",
-      "endtime": "2026-12-20T23:59:00-03:00"
+      "polyline": "-23.536527 -46.780601 -23.536616 -46.780660",
+      "creationtime": "2026-12-22T22:30:55-03:00",
+      "starttime": "2026-12-22T22:35:00-03:00",
+      "endtime": "2026-12-22T23:59:00-03:00"
     }
   ]
 }
