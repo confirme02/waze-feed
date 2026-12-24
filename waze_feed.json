@@ -1,15 +1,16 @@
 {
   "incidents": [
     {
-      "id": "1797989455273",
-      "type": "CONSTRUCTION",
-      "description": "OBRAS NA VIA",
-      "street": "Avenida dos Autonomistas",
+      "id": "1798116220381",
+      "type": "ROAD_CLOSED",
+      "subtype": "ROAD_CLOSED_CONSTRUCTION",
+      "description": "OBRA DA SABESP",
+      "street": "Rua Itabuna",
       "direction": "BOTH_DIRECTIONS",
-      "polyline": "-23.536527 -46.780601 -23.536616 -46.780660",
-      "creationtime": "2026-12-22T22:30:55-03:00",
-      "starttime": "2026-12-22T22:35:00-03:00",
-      "endtime": "2026-12-22T23:59:00-03:00"
+      "polyline": "-23.536773 -46.775869 -23.536832 -46.775709 -23.536891 -46.775515 -23.536935 -46.775360 -23.536965 -46.775253",
+      "creationtime": "2026-12-24T09:43:40-03:00",
+      "starttime": "2026-12-24T09:43:00-03:00",
+      "endtime": "2026-12-24T12:00:00-03:00"
     }
   ]
 }
